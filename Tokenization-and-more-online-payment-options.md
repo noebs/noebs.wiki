@@ -30,6 +30,6 @@ Mobile app is the most secure on of them all. It is like their email address. Al
 
 Web.soluspay.net is quite similar to mobile as we can only risk unsafe transactions, which again we can enforce too.
 
-pay.noebs.dev is quite problematic. We use it for merchants and consumer to be able to accept money and send one too. 
+Currently, we explicitly ask card holders to submit their: `pan`, `ipin`, `expDate` per each transaction. We neither store card info, nor do we allow our merchants to store it too. On the surface it might seem to be a good security practice, but it could be the opposite. [In some cases it more secure to *not* enter PIN than entering it](https://github.com/adonese/visa#how-noebs-works). We cannot allow storefronts and ecommerce to store card holder info. It is a bad UX to ask the user every time to submit their card holder info after each purchasing.
 
 Tokenization can help us in that the merchant (or biller ID) won't be able to store card info, and they can only ever use its token.
