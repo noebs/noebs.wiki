@@ -1,0 +1,35 @@
+## Tokenization
+
+Is the process of generating alternative, non related data to replace PAN. So that the pan won't be used online to make transactions. Tokenization can be thought of as delegating the security to the pan vault in the provider's servers, as oppose of allowing the user to directly use their pans.
+
+We cannot tokenize key authentication data such as magcard info, cvv, pin.
+
+
+Tokenization process in openpay effectively store:
+
+- PAN
+- PIN
+- ExpDate
+
+And other relevant info to the customer. Relevant info as in unique info that is associated to this customer. We can get back to this later under Anti Fraud module.
+
+
+Fraud module
+
+Effectively we want to ensure that the transaction that made by this customer is actually originated from them.
+
+We can go all fancy about it, but for simplification, we want these stuff:
+
+- Mobile clients (or more clear, android app)
+- Web clients:
+	- web.soluspay.net
+	- pay.noebs.dev
+	- t.me/cashqbot
+
+Mobile app is the most secure on of them all. It is like their email address. Also in mobile app they are limited to the scope of transactions they can commit. We can enforce a ceiling on the maximum amount per unsafe transactions. Unsafe transactions like card transfer or account transfer.
+
+Web.soluspay.net is quite similar to mobile as we can only risk unsafe transactions, which again we can enforce too.
+
+pay.noebs.dev is quite problematic. We use it for merchants and consumer to be able to accept money and send one too. 
+
+Tokenization can help us in that the merchant (or biller ID) won't be able to store card info, and they can only ever use its token.
