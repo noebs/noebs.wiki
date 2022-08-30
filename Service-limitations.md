@@ -11,7 +11,7 @@ We aim to provide a single source of truth for all EBS amount limitations, that 
 | Service | Maximum Amount Per Day |
 |---------|-------------------------|
 | Electricity / Utility Bills | 10,000 per transaction, 20,000 per day |
-| MTN Airtime | 10,000 per transaction, 20,000 per day |
+| MTN Airtime | 5,000 per transaction, 10,000 per day |
 | Zain Airtime | 10,000 per transaction, 20,000 per day |
 | Sudani Airtime | 10,000 per transaction, 20,000 per day |
 | Peer to Peer | 1,000,000 per transaction, 5M per day |
